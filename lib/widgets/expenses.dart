@@ -1,5 +1,6 @@
 import 'package:dead_head_cost/models/expense.dart';
 import 'package:dead_head_cost/widgets/expense_list/expenses_list.dart';
+import 'package:dead_head_cost/widgets/new_expense.dart';
 import 'package:flutter/material.dart';
 
 class Expenses extends StatefulWidget {
@@ -30,15 +31,21 @@ class _ExpensesState extends State<Expenses> {
       category: Category.offerings
     ),
   ];
+
+  void _openAddExpenseOverlay(){
+    showModalBottomSheet(
+      context: context, 
+      builder: (context) => NewExpense(),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
         actions: [
           IconButton(
-            onPressed: (){
-              print('Add New Expenses');
-            }, 
+            onPressed: _openAddExpenseOverlay, 
             icon: const Icon(Icons.add))
         ],
         title: const Text('Dead Head Cost'),
