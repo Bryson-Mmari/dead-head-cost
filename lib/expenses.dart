@@ -12,7 +12,7 @@ class _ExpensesState extends State<Expenses> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Expenses'),
+        title: const Text('Dead Head Cost'),
       ),
       body: Padding(
         padding: const EdgeInsets.all(16.0),
