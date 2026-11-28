@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 
 const uuid = Uuid();
@@ -11,6 +12,17 @@ enum Category{
   offerings,
   bribes
 }
+
+const categoryIcons ={
+  Category.food: Icons.lunch_dining,
+  Category.travel: Icons.flight_takeoff,
+  Category.entertainment: Icons.movie,
+  Category.works: Icons.work,
+  Category.bribes: Icons.woman,
+  Category.offerings: Icons.wallet_giftcard,
+  Category.accessories: Icons.computer
+};
+
 class Expense{
   Expense({
     required this.title,
@@ -24,4 +36,8 @@ class Expense{
   final double amount;
   final DateTime date;
   final Category category;
+
+  String get formattedDate{
+    return date.toString();
+  }
 }
