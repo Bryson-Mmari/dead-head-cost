@@ -34,6 +34,13 @@ class _ExpensesState extends State<Expenses> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        actions: [
+          IconButton(
+            onPressed: (){
+              print('Add New Expenses');
+            }, 
+            icon: const Icon(Icons.add))
+        ],
         title: const Text('Dead Head Cost'),
       ),
       body: Padding(
