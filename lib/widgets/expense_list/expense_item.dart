@@ -1,5 +1,5 @@
 import 'package:dead_head_cost/models/expense.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ExpenseItem extends StatelessWidget {
   const ExpenseItem({super.key, required this.expenses});
